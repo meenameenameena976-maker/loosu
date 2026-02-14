@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #ff9a9e, #fecfef);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  color: rgb(171, 62, 62);
+  font-size: 40px;
+}
+
+.emoji-container {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.heart-btn {
+  width: 120px;
+  height: 120px;
+  background: red;
+  position: relative;
+  transform: rotate(-45deg);
+  border: none;
+  cursor: pointer;
+}
+
+.heart-btn:before,
+.heart-btn:after {
+  content: "";
+  width: 120px;
+  height: 120px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart-btn:before {
+  top: -60px;
+  left: 0;
+}
+
+.heart-btn:after {
+  left: 60px;
+  top: 0;
+}
